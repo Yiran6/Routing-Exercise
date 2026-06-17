@@ -1,0 +1,3 @@
+vehicle_id,vehicle_name,depot_name,num_centroids_visited,total_time_minutes,total_time_hours
+1,UW Seattle vehicle,UW Seattle,251,1221,20.35
+2,Gonzaga vehicle,Gonzaga University,105,868,14.466666666666667

@@ -1,0 +1,9 @@
+pandas
+numpy
+geopandas
+shapely
+haversine
+ortools
+tqdm
+jupyter
+ipykernel
